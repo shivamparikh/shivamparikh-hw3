@@ -1,4 +1,7 @@
 Shivam Parikh
+Github username: shivamparikh
+Netlify URL: https://hbs-event-auction.netlify.app/
+PRD Link: https://docs.google.com/document/d/1FOAWWKTx--sKfgV8190m0qH5ehfnhtPBDyBdPqXkLLY/edit?usp=sharing
 
 
 # Dutch Auction Marketplace Prototype
