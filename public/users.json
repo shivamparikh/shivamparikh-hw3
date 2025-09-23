@@ -1,0 +1,17 @@
+[
+  {"id": 1, "firstName": "Alice", "lastName": "Johnson", "email": "ajohnson@mba2026.hbs.edu"},
+  {"id": 2, "firstName": "Bob", "lastName": "Smith", "email": "bsmith@mba2026.hbs.edu"},
+  {"id": 3, "firstName": "Charlie", "lastName": "Brown", "email": "cbrown@mba2026.hbs.edu"},
+  {"id": 4, "firstName": "Diana", "lastName": "Davis", "email": "ddavis@mba2026.hbs.edu"},
+  {"id": 5, "firstName": "Eve", "lastName": "Wilson", "email": "ewilson@mba2026.hbs.edu"},
+  {"id": 6, "firstName": "Frank", "lastName": "Miller", "email": "fmiller@mba2026.hbs.edu"},
+  {"id": 7, "firstName": "Grace", "lastName": "Moore", "email": "gmoore@mba2026.hbs.edu"},
+  {"id": 8, "firstName": "Henry", "lastName": "Taylor", "email": "htaylor@mba2026.hbs.edu"},
+  {"id": 9, "firstName": "Ivy", "lastName": "Anderson", "email": "ianderson@mba2026.hbs.edu"},
+  {"id": 10, "firstName": "Jack", "lastName": "Thomas", "email": "jthomas@mba2026.hbs.edu"},
+  {"id": 11, "firstName": "Kate", "lastName": "Jackson", "email": "kjackson@mba2026.hbs.edu"},
+  {"id": 12, "firstName": "Leo", "lastName": "White", "email": "lwhite@mba2026.hbs.edu"},
+  {"id": 13, "firstName": "Mia", "lastName": "Harris", "email": "mharris@mba2026.hbs.edu"},
+  {"id": 14, "firstName": "Noah", "lastName": "Martin", "email": "nmartin@mba2026.hbs.edu"},
+  {"id": 15, "firstName": "Olivia", "lastName": "Garcia", "email": "ogarcia@mba2026.hbs.edu"}
+]
